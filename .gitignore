@@ -1,0 +1,45 @@
+# Environment variables (IMPORTANT: Keep API keys secure)
+.env
+.env.local
+.env.production
+.env.development
+.env.*.local
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.node_repl_history
+
+# Build outputs
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+debug.log
+error.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime
+.cache/
+
+# Dependencies lock files
+package-lock.json
+yarn.lock
+
+# Temporary test files
+test.js
+api-test.js
